@@ -2,15 +2,14 @@
   var E = window.EKO, $ = function (id) { return document.getElementById(id); };
   var oyna = $('oyna'), durum = $('durum'), cubuk = $('cubuk'), tam = $('tam'), tuval = $('unity-canvas');
   function hata() {
-    durum.textContent = E.hata; cubuk.hidden = true; oyna.disabled = false; oyna.textContent = E.tekrar;
+    durum.textContent = E.hata; cubuk.hidden = true; oyna.hidden = false; oyna.textContent = E.tekrar;
   }
   // Oyun tuşları sayfayı kaydırmasın.
   tuval.addEventListener('keydown', function (e) {
     if (/^(Space|Backspace|Arrow)/.test(e.code)) e.preventDefault();
   });
-  // Oyun yalnız düğmeye basınca iner; sayfa ilk açılışta hafif kalır.
-  oyna.addEventListener('click', function () {
-    oyna.disabled = true; cubuk.hidden = false; durum.textContent = E.yukleniyor;
+  function basla() {
+    oyna.hidden = true; cubuk.hidden = false; durum.textContent = E.yukleniyor;
     var s = document.createElement('script');
     s.src = E.kok + 'Build/WebGL.loader.js?v=' + E.v;
     s.onerror = hata;
@@ -33,5 +32,9 @@
       }).catch(function (e) { console.error(e); hata(); });
     };
     document.body.appendChild(s);
-  });
+  }
+  oyna.addEventListener('click', basla);
+  // Sayfa açılınca oyun kendiliğinden başlar. Telefonda oynanamadığı için orada indirme düğmeye bağlıdır.
+  if (matchMedia('(hover: none) and (pointer: coarse)').matches) oyna.hidden = false;
+  else basla();
 })();

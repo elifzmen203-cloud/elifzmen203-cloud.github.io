@@ -22,57 +22,34 @@
 <meta name="theme-color" content="#2b6c7c">
 <link rel="icon" type="image/png" href="medya/simge.png">
 <link rel="preload" href="medya/PixelifySans-Bold.ttf" as="font" type="font/ttf" crossorigin>
-<link rel="stylesheet" href="eko.css?v=7e63a6abff">
+<link rel="stylesheet" href="eko.css?v=096113f8ed">
 <script type="application/ld+json">{"@context": "https://schema.org", "@type": "VideoGame", "name": "Eko", "url": "https://elifzmen203-cloud.github.io/eko/", "description": "Eko, kendi kayıtlarınla birlikte oynadığın ücretsiz bir bulmaca platform oyunu. İndirme ve üyelik yok, tarayıcıda açılır. Türkçe ve İngilizce, 27 bölüm.", "image": "https://elifzmen203-cloud.github.io/eko/medya/paylasim.png", "genre": "Bulmaca, platform", "gamePlatform": "Web browser", "operatingSystem": "Any", "applicationCategory": "Game", "playMode": "SinglePlayer", "inLanguage": ["tr", "en"], "author": {"@type": "Person", "name": "Elif"}, "isAccessibleForFree": true, "offers": {"@type": "Offer", "price": "0", "priceCurrency": "USD"}}</script>
 </head>
-<body>
+<body class="oyun">
 <header class="ust">
   <a class="marka" href="./" aria-label="Eko"><span class="yuz" aria-hidden="true"></span>Eko</a>
-  <a class="dil" href="en/" hreflang="en" lang="en">English</a>
+  <nav>
+    <button id="tam" type="button" hidden>Tam ekran</button>
+    <a href="hakkinda/">Hakkında</a>
+    <a href="en/" hreflang="en" lang="en">English</a>
+  </nav>
 </header>
-<main>
-  <section class="oyun" aria-label="Eko oyun ekranı">
-    <div class="sahne" id="sahne">
-      <canvas id="unity-canvas" width="1280" height="720" tabindex="-1" aria-label="Eko oyun ekranı"></canvas>
-      <div class="kapak" id="kapak">
-        <div class="yazi">
-          <h1>Her denemen bir eko bırakır</h1>
-          <p>Eko, kendi kayıtlarınla birlikte çözdüğün bir bulmaca platform oyunu. Hareketini kaydet, sonra yanında oynasın.</p>
-          <button id="oyna" type="button">Eko&#x27;yu oyna</button>
-          <p class="kucuk" id="durum" role="status">Ücretsiz, üyelik yok. İlk açılışta 23 MB iner.</p>
-          <div class="cubuk" id="cubuk" hidden><i></i></div>
-        </div>
-        <div class="eko" aria-hidden="true"><b></b><b></b><b></b></div>
-      </div>
-    </div>
-    <div class="alt">
+<main class="sahne">
+  <canvas id="unity-canvas" width="1280" height="720" tabindex="-1" aria-label="Eko oyun ekranı"></canvas>
+  <div class="kapak" id="kapak">
+    <div class="yazi">
+      <h1>Her denemen bir eko bırakır</h1>
+      <p>Eko, kendi kayıtlarınla birlikte çözdüğün bir bulmaca platform oyunu. Hareketini kaydet, sonra yanında oynasın.</p>
       <p class="dokunma">Eko klavye ya da oyun koluyla oynanır; bilgisayardan açman gerekir.</p>
-      <button id="tam" type="button" hidden>Tam ekran</button>
+      <button id="oyna" type="button" hidden>Eko&#x27;yu oyna</button>
+      <p class="kucuk" id="durum" role="status"></p>
+      <div class="cubuk" id="cubuk" hidden><i></i></div>
+      <noscript><p>Oyunu açmak için tarayıcında JavaScript açık olmalı.</p></noscript>
     </div>
-  </section>
-
-  <section class="metin">
-    <h2>Nasıl oynanır</h2>
-    <p>Bir yapay zekâ sunucusunun içinde yaşayan küçük bir programsın. Hareketlerin en çok 10 saniyelik turlar hâlinde kaydedilir. R&#x27;ye bastığında kaydın bir ekoya dönüşür ve sen baştan başlarken o, az önce yaptıklarını tekrar eder.</p><p>Ekon düğmenin üstünde durup sana kapıyı açık tutabilir, çukurda köprü olabilir ya da tek başına çıkamayacağın yere basamak olur. Kapıya ulaşmak için kendinle iş birliği yapman gerekir.</p><p>Uzun bir eğitim bölümü ve 27 kısa bölüm var. Her bölümde üç yıldız kazanabilirsin: bitir, az eko kullan, hızlı ol.</p>
-  </section>
-
-  <section class="kareler" aria-label="Oyundan görüntüler">
-    <figure><img src="medya/ilk-eko.webp" width="1120" height="630" loading="lazy" alt="Mavi eko sarı düğmenin üstünde duruyor, beyaz Eko açık kapıdan geçip çıkışa yaklaşıyor"><figcaption>Mavi eko düğmede bekler, kapı sana açık kalır.</figcaption></figure><figure><img src="medya/yay.webp" width="1120" height="630" loading="lazy" alt="Yeşil ağ bölgesinde Eko, yayın solunda duruyor; çıkış yüksek bir duvarın üstünde"><figcaption>Yay seni yukarı fırlatır; havada yön vermek sana kalmış.</figcaption></figure><figure><img src="medya/bot.webp" width="1120" height="630" loading="lazy" alt="Kırmızı bölgede antivirüs botu iki duvarın arasında devriye geziyor"><figcaption>Antivirüs botu seni görünce kovalar ama ekolarını göremez.</figcaption></figure><figure><img src="medya/laboratuvar.webp" width="1120" height="630" loading="lazy" alt="Gece laboratuvarda bir bilgisayarın başında duran iki mühendis"><figcaption>Hikâye, geç saatte çalışan iki mühendisin laboratuvarında başlar.</figcaption></figure>
-  </section>
-
-  <section class="metin">
-    <h2>Tuşlar</h2>
-    <dl class="tuslar"><dt><kbd>A</kbd> <kbd>D</kbd></dt><dd>Yürü (ok tuşları da olur)</dd><dt><kbd>Boşluk</kbd></dt><dd>Zıpla</dd><dt><kbd>R</kbd></dt><dd>Turu bitir, eko bırak</dd><dt><kbd>Q</kbd></dt><dd>Son ekoyu sil</dd><dt><kbd>S</kbd></dt><dd>Son ekoyu kalıcı bloğa çevir</dd><dt><kbd>F</kbd></dt><dd>Veri paketini al ya da bırak</dd><dt><kbd>Backspace</kbd></dt><dd>Turu baştan al</dd><dt><kbd>Enter</kbd></dt><dd>Bölümü sıfırla</dd><dt><kbd>N</kbd></dt><dd>Sonraki bölüme atla</dd><dt><kbd>Esc</kbd></dt><dd>Duraklat</dd></dl>
-    <p>Oyun kolu da çalışır.</p>
-  </section>
-
-  <section class="metin">
-    <h2>Merak edilenler</h2>
-    <h3>Eko ücretsiz mi?</h3><p>Evet. İndirme, üyelik ve reklam yok; oyun doğrudan tarayıcıda açılır.</p><h3>Telefonda oynanır mı?</h3><p>Hayır. Dokunmatik kontrol yok; klavye ya da oyun kolu gerekir.</p><h3>İlerlemem kaydedilir mi?</h3><p>Evet, kullandığın tarayıcıda saklanır. Tarayıcı verilerini silersen ilerlemen de silinir.</p><h3>Bir bölümde takıldım, ne yapayım?</h3><p>N tuşuyla sonraki bölüme geçebilirsin.</p>
-  </section>
+    <div class="eko" aria-hidden="true"><b></b><b></b><b></b></div>
+  </div>
 </main>
-<footer><p>Eko&#x27;yu Elif tasarladı ve anlatıcıyı seslendirdi. Kodun, görsellerin ve seslerin yapımında Claude Code, Antigravity ve Codex kullanıldı.</p><p>Yazı tipi: Pixelify Sans (SIL Open Font License 1.1).</p></footer>
 <script>window.EKO={"yukleniyor": "Oyun iniyor", "aciliyor": "Oyun açılıyor", "hata": "Oyun yüklenemedi. Bağlantını kontrol edip yeniden dene.", "tekrar": "Yeniden dene", "kok": "", "v": "50d9d742f3"};</script>
-<script src="eko.js?v=2ac95a83f1"></script>
+<script src="eko.js?v=84174854f2"></script>
 </body>
 </html>

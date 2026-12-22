@@ -22,57 +22,34 @@
 <meta name="theme-color" content="#2b6c7c">
 <link rel="icon" type="image/png" href="../medya/simge.png">
 <link rel="preload" href="../medya/PixelifySans-Bold.ttf" as="font" type="font/ttf" crossorigin>
-<link rel="stylesheet" href="../eko.css?v=7e63a6abff">
+<link rel="stylesheet" href="../eko.css?v=096113f8ed">
 <script type="application/ld+json">{"@context": "https://schema.org", "@type": "VideoGame", "name": "Eko", "url": "https://elifzmen203-cloud.github.io/eko/en/", "description": "Eko is a free puzzle platformer where you record your moves and play beside your own echoes. Runs in the browser, no download or sign-up. 27 levels.", "image": "https://elifzmen203-cloud.github.io/eko/medya/paylasim.png", "genre": "Puzzle, platformer", "gamePlatform": "Web browser", "operatingSystem": "Any", "applicationCategory": "Game", "playMode": "SinglePlayer", "inLanguage": ["tr", "en"], "author": {"@type": "Person", "name": "Elif"}, "isAccessibleForFree": true, "offers": {"@type": "Offer", "price": "0", "priceCurrency": "USD"}}</script>
 </head>
-<body>
+<body class="oyun">
 <header class="ust">
   <a class="marka" href="./" aria-label="Eko"><span class="yuz" aria-hidden="true"></span>Eko</a>
-  <a class="dil" href="../" hreflang="tr" lang="tr">Türkçe</a>
+  <nav>
+    <button id="tam" type="button" hidden>Full screen</button>
+    <a href="about/">About</a>
+    <a href="../" hreflang="tr" lang="tr">Türkçe</a>
+  </nav>
 </header>
-<main>
-  <section class="oyun" aria-label="Eko game screen">
-    <div class="sahne" id="sahne">
-      <canvas id="unity-canvas" width="1280" height="720" tabindex="-1" aria-label="Eko game screen"></canvas>
-      <div class="kapak" id="kapak">
-        <div class="yazi">
-          <h1>Every run leaves an echo</h1>
-          <p>Eko is a puzzle platformer you solve together with your own recordings. Record a run, then play beside it.</p>
-          <button id="oyna" type="button">Play Eko</button>
-          <p class="kucuk" id="durum" role="status">Free, no sign-up. The first launch downloads 23 MB.</p>
-          <div class="cubuk" id="cubuk" hidden><i></i></div>
-        </div>
-        <div class="eko" aria-hidden="true"><b></b><b></b><b></b></div>
-      </div>
-    </div>
-    <div class="alt">
+<main class="sahne">
+  <canvas id="unity-canvas" width="1280" height="720" tabindex="-1" aria-label="Eko game screen"></canvas>
+  <div class="kapak" id="kapak">
+    <div class="yazi">
+      <h1>Every run leaves an echo</h1>
+      <p>Eko is a puzzle platformer you solve together with your own recordings. Record a run, then play beside it.</p>
       <p class="dokunma">Eko needs a keyboard or gamepad, so open it on a computer.</p>
-      <button id="tam" type="button" hidden>Full screen</button>
+      <button id="oyna" type="button" hidden>Play Eko</button>
+      <p class="kucuk" id="durum" role="status"></p>
+      <div class="cubuk" id="cubuk" hidden><i></i></div>
+      <noscript><p>Turn on JavaScript in your browser to run the game.</p></noscript>
     </div>
-  </section>
-
-  <section class="metin">
-    <h2>How it works</h2>
-    <p>You are a small program living inside an AI server. Your moves are recorded in runs of up to ten seconds. Press R and the recording becomes an echo: you start again while it repeats what you just did.</p><p>An echo can stand on a switch to keep a door open, bridge a pit, or be the step up to a place you can&#x27;t reach alone. Getting to the exit means cooperating with yourself.</p><p>There is a long tutorial and 27 short levels. Each one has three stars: finish it, use few echoes, be quick.</p>
-  </section>
-
-  <section class="kareler" aria-label="Screenshots">
-    <figure><img src="../medya/ilk-eko.webp" width="1120" height="630" loading="lazy" alt="A blue echo stands on a yellow switch while white Eko passes the open door towards the exit"><figcaption>The blue echo waits on the switch, so the door stays open for you.</figcaption></figure><figure><img src="../medya/yay.webp" width="1120" height="630" loading="lazy" alt="Eko stands left of a spring in the green network zone; the exit is on top of a high wall"><figcaption>The spring launches you. Steering in the air is up to you.</figcaption></figure><figure><img src="../medya/bot.webp" width="1120" height="630" loading="lazy" alt="An antivirus bot patrols between two walls in the red zone"><figcaption>The antivirus bot chases you on sight but can&#x27;t see your echoes.</figcaption></figure><figure><img src="../medya/laboratuvar.webp" width="1120" height="630" loading="lazy" alt="Two engineers at a computer in a lab at night"><figcaption>The story starts in a lab where two engineers are working late.</figcaption></figure>
-  </section>
-
-  <section class="metin">
-    <h2>Controls</h2>
-    <dl class="tuslar"><dt><kbd>A</kbd> <kbd>D</kbd></dt><dd>Move (arrow keys work too)</dd><dt><kbd>Space</kbd></dt><dd>Jump</dd><dt><kbd>R</kbd></dt><dd>End the run and leave an echo</dd><dt><kbd>Q</kbd></dt><dd>Delete the last echo</dd><dt><kbd>S</kbd></dt><dd>Turn the last echo into a permanent block</dd><dt><kbd>F</kbd></dt><dd>Pick up or drop a data packet</dd><dt><kbd>Backspace</kbd></dt><dd>Retry the run</dd><dt><kbd>Enter</kbd></dt><dd>Reset the level</dd><dt><kbd>N</kbd></dt><dd>Skip to the next level</dd><dt><kbd>Esc</kbd></dt><dd>Pause</dd></dl>
-    <p>Gamepads work as well.</p>
-  </section>
-
-  <section class="metin">
-    <h2>Questions</h2>
-    <h3>Is Eko free?</h3><p>Yes. No download, no sign-up and no ads; it runs in your browser.</p><h3>Can I play on a phone?</h3><p>No. There are no touch controls; you need a keyboard or gamepad.</p><h3>Is my progress saved?</h3><p>Yes, in the browser you play in. Clearing your browser data clears your progress.</p><h3>I&#x27;m stuck on a level. What can I do?</h3><p>Press N to move on to the next one.</p><h3>Which languages does it support?</h3><p>English and Turkish. The narrator speaks Turkish, with English subtitles.</p>
-  </section>
+    <div class="eko" aria-hidden="true"><b></b><b></b><b></b></div>
+  </div>
 </main>
-<footer><p>Eko was designed by Elif, who also voiced the narrator. Claude Code, Antigravity and Codex were used to make the code, art and sound.</p><p>Typeface: Pixelify Sans (SIL Open Font License 1.1).</p></footer>
 <script>window.EKO={"yukleniyor": "Downloading the game", "aciliyor": "Starting the game", "hata": "The game didn't load. Check your connection and try again.", "tekrar": "Try again", "kok": "../", "v": "50d9d742f3"};</script>
-<script src="../eko.js?v=2ac95a83f1"></script>
+<script src="../eko.js?v=84174854f2"></script>
 </body>
 </html>
