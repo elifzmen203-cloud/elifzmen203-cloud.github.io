@@ -1,5 +1,4 @@
 User-agent: *
 Allow: /
 
-Sitemap: https://elifzmen203-cloud.github.io/eko/sitemap.xml
 Sitemap: https://elifzmen203-cloud.github.io/site-atolyesi/sitemap.xml
